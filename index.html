@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>uni-tel</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="./index.js" async></script>
+    <script src="./capture.js" defer></script>
+  </head>
+
+  <body>
+    <div class="wrapper">
+      <div class="header">
+        <img src="./assets/just_logo.jpg" alt="logo" class="logo" />
+        <nav>
+          <a href="#practice">Practice</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contacts">Contacts</a>
+        </nav>
+      </div>
+
+      <div class="practice" id="practice">
+        <h1 class="title">Practice</h1>
+
+        <div class="block titles">
+          <h2>Заголовки</h2>
+          <p>Заголовки на сайте могут быть разных уровней...</p>
+          <div class="kindsOfTitles">
+            <h1>Заголовок первого уровня</h1>
+            <h2>Заголовок второго уровня</h2>
+            <h3>Заголовок третьего уровня</h3>
+            <h4>Заголовок четвертого уровня</h4>
+            <h5>Заголовок пятого уровня</h5>
+            <h6>Заголовок шестого уровня</h6>
+          </div>
+        </div>
+
+        <div class="block lists">
+          <h2>Списки</h2>
+          <p>Каждый элемент списка создается с помощью тега <span>li</span>...</p>
+          <ul class="list">
+            Маркированный список
+            <li>Пункт 1</li>
+            <li>
+              Список внутри списка
+              <ul>
+                <li>Подпункт 1</li>
+                <li>Подпункт 2</li>
+              </ul>
+            </li>
+            <li>Пункт 3</li>
+          </ul>
+          <ol class="list">
+            Нумерованный список
+            <li>Пункт 1</li>
+            <li>Пункт 2</li>
+            <ul>
+              <li>Подпункт 1</li>
+              <li>Подпункт 2</li>
+            </ul>
+            <li>Пункт 3</li>
+            <ol>
+              <li>Подпункт 1</li>
+              <li>Подпункт 2</li>
+            </ol>
+          </ol>
+        </div>
+
+        <div class="block tables">
+          <h2>Таблицы</h2>
+          <p>В HTML таблицы создаются с помощью тега <span>table</span>...</p>
+          <table>
+            <tr>
+              <th>Студент</th>
+              <th>Группа</th>
+              <th>Предмет</th>
+            </tr>
+            <tr>
+              <td>Сидоров Сидр</td>
+              <td>ИКПИ-05</td>
+              <td>WEB-технологии</td>
+            </tr>
+            <tr>
+              <td>Мишарев Писа</td>
+              <td>ИКТС-12</td>
+              <td>Квантовые приборы</td>
+            </tr>
+          </table>
+        </div>
+
+        <div class="block pics">
+          <h2>Изображения</h2>
+          <p>В HTML можно создавать картинки с помощью тега <span>img</span>...</p>
+          <div class="pic">
+            <img src="./assets/ok.jpg" alt="no ok" />
+          </div>
+        </div>
+
+        <div class="block links">
+          <h2>Ссылки</h2>
+          <p>В HTML ссылки создаются с помощью тега <span>a</span>...</p>
+          <a href="https://developer.mozilla.org/ru/" target="_blank">
+            Ссылка на методичку
+          </a>
+        </div>
+
+        <div class="block forms">
+          <h2>Формы</h2>
+          <form action="">
+            <input type="text" name="anyText" id="anyText" placeholder="Любой текст" />
+            <input type="number" name="onlyNumbers" id="onlyNumbers" placeholder="Только числа" />
+            <input type="tel" name="phone" id="phone" placeholder="Номер телефона" />
+            <input type="email" name="email" id="email" placeholder="Почта" />
+            <input type="password" name="password" id="password" placeholder="Пароль" />
+
+            <!-- Чекбокс "показать пароль" -->
+            <label class="show-password-label">
+              <input type="checkbox" id="showPassword" /> Показать пароль
+            </label>
+
+            <input type="color" id="color" name="color" placeholder="Цвет" />
+            <input type="range" id="range" name="range" />
+            <input type="date" id="date" name="date" />
+            <input type="datetime-local" id="datetime" name="datetime" />
+            <input type="checkbox" id="checkbox" name="checkbox" />
+
+            <div class="radioblock" name="radio">
+              <div class="answers">
+                <input type="radio" name="radio" id="answer1" />
+                <label for="answer1">Ответ 1</label>
+              </div>
+              <div class="answers">
+                <input type="radio" name="radio" id="answer2" />
+                <label for="answer2">Ответ 2</label>
+              </div>
+            </div>
+          </form>
+
+          <button type="submit" id="submitBtn" disabled="true">Отправить</button>
+        </div>
+      </div>
+
+      <!-- CAMERA BLOCK -->
+      <div class="camera block" id="cameraBlock">
+        <h2>Camera</h2>
+        <div class="camera-controls">
+          <label>width: <input type="range" id="widthSlider" min="200" max="800" value="400" step="1"></label>
+          <label>brightness: <input type="range" id="brightnessSlider" min="0" max="2" step="0.01" value="1"></label>
+          <label>opacity: <input type="range" id="opacitySlider" min="0" max="1" step="0.01" value="1"></label>
+          <label>contrast: <input type="range" id="contrastSlider" min="0" max="2" step="0.01" value="1"></label>
+          <label>saturate: <input type="range" id="saturateSlider" min="0" max="2" step="0.01" value="1"></label>
+        </div>
+        <div class="camera-preview">
+          <video id="video" autoplay playsinline></video>
+        </div>
+        <button id="takePhotoBtn" class="camera-btn">Take photo</button>
+        <div class="photo-result">
+          <h3>Последний снимок:</h3>
+          <canvas id="photoCanvas" style="display: none;"></canvas>
+          <img id="photoImg" alt="your photo">
+        </div>
+      </div>
+      
+      <div class="about" id="about">
+        <h1 class="title">What about me?</h1>
+        <div class="info">
+          <div class="infoAboutMe">
+            <div class="myname">
+              <h3>Казаков Дмитрий Игоревич</h3>
+              <p>Мужчина, 20 лет, родился 4 декабря 2005</p>
+            </div>
+            <p>
+              Я будущий инженер-проектировщик. Обучаюсь на третьем курсе
+              Санкт-Петербургского Государственного Университета им. проф. Бонч-Бруевича.
+              На направлении "Инфокоммуникационные технологии и системы специальной связи".
+            </p>
+            <p>
+              В свободное время я занимаюсь проектированием, изучаю
+              программирование и развиваю навыки работы в визуализации
+              данных.
+            </p>
+          </div>
+          <img src="./assets/me.jpg" alt="my photo" class="myphoto" />
+        </div>
+      </div>
+
+      <div class="skills" id="skills">
+        <h1 class="title">Skills</h1>
+        <p>HTML5, CSS3, адаптивная верстка, Git и GitHub, углубленно Python, AutoCad, Компас-3D, PowerBI, DaVinchi Resolve, Photoshop, C++.</p>
+      </div>
+
+      <div class="portfolio" id="portfolio">
+        <h1 class="title">Portfolio</h1>
+        <p>
+          Учебные проекты по работе с графическими библиотеками на языке
+          программирования Python. Проектирование сетей абонентского доступа
+          в условиях частной, многоэтажной застройки. Разработка рабочей 
+          документации на монтаж систем видеонаблюдения по контактным сетям.
+        </p>
+      </div>
+
+      <div class="contacts" id="contacts">
+        <h1 class="title">Contacts</h1>
+        <p>Email: <a href="mailto:143kazakov.di@gmail.com" target="_blank">143kazakov.di@gmail.com</a></p>
+        <p>Telegram: <a href="https://t.me/kkazakov_di" target="_blank">@kkazakov_di</a></p>
+        <p>GitHub: <a href="https://github.com/eza1san">github.com/eza1san</a></p>
+        <p>Google Drive: <a href="https://goo.su/K3It">goo.su/K3It</a></p>
+      </div>
+    </div>
+  </body>
+</html>

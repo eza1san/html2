@@ -1,0 +1,557 @@
+/* Селектор применяется ко всему документу */
+* {
+  padding: 0; /* Внутренние отступы */
+  margin: 0; /* Внешние отступы */
+  box-sizing: border-box; /* Размер включает padding и border */
+  font-family: Arial, Helvetica, sans-serif; /* Основной шрифт */
+  --mainColor: #087ea4; /* CSS-переменная основного цвета */
+  scroll-behavior: smooth; /* Плавная прокрутка */
+}
+
+/* WRAPPER */
+.wrapper {
+  width: 60vw; /* Ширина блока относительно экрана */
+  margin: auto; /* Выравнивание по центру */
+}
+
+/* HEADER */
+.header {
+  width: 100%; /* Ширина блока */
+  height: 4rem; /* Высота блока */
+  display: flex; /* Flex-контейнер */
+  flex-direction: row; /* Элементы располагаются в строку */
+  justify-content: flex-start; /* Выравнивание по горизонтали */
+  align-items: center; /* Выравнивание по вертикали */
+  gap: 2rem; /* Расстояние между элементами */
+}
+
+.logo {
+  width: 32px; /* Ширина логотипа */
+}
+
+nav a {
+  text-decoration: none; /* Убирает подчеркивание */
+  color: black; /* Цвет текста */
+  text-transform: uppercase; /* Текст заглавными буквами */
+  font-size: 16px; /* Размер шрифта */
+  transition: all 0.3s ease; /* Плавная анимация */
+}
+
+nav a:hover {
+  color: var(--mainColor); /* Цвет ссылки при наведении */
+}
+
+/* PRACTICE */
+.practice {
+  display: grid; /* Grid-контейнер */
+  grid-template-columns: repeat(2, 1fr); /* Две колонки */
+  grid-gap: 1.5rem; /* Отступы между блоками */
+  grid-template-rows: minmax(auto, auto); /* Высота строк */
+  margin-top: 2rem; /* Отступ сверху */
+}
+
+/* Стили для span */
+span {
+  font-family: "Courier New", Courier, monospace; /* Моноширинный шрифт */
+  font-weight: 700; /* Жирность текста */
+  color: green; /* Цвет текста */
+}
+
+/* Заголовок Practice */
+.practice h1 {
+  grid-area: 1 / 1 / 2 / 3; /* Растягиваем заголовок на две колонки */
+  margin: 0; /* Убираем отступ */
+}
+
+/* Блоки внутри practice */
+.practice .block {
+  width: 100%; /* Ширина блока */
+  background: #f8f8f8; /* Цвет фона */
+  border: 1px solid #dddddd; /* Граница */
+  border-radius: 10px; /* Скругление углов */
+  padding: 1rem; /* Внутренний отступ */
+}
+
+/* Абзацы */
+.practice .block p {
+  margin-bottom: 1rem; /* Отступ снизу */
+}
+
+/* Заголовки второго уровня */
+.practice .block h2 {
+  text-indent: 2rem; /* Красная строка */
+  color: var(--mainColor); /* Цвет заголовка */
+  margin-bottom: 0.5rem; /* Отступ снизу */
+}
+
+/* Блок заголовков */
+.practice .kindsOfTitles {
+  margin: 1rem 0; /* Отступы сверху и снизу */
+}
+
+.practice .kindsOfTitles h2,
+.practice .kindsOfTitles h1 {
+  text-indent: 0; /* Убираем красную строку */
+  color: black; /* Черный цвет текста */
+  margin: 0; /* Убираем отступы */
+}
+
+/* Списки */
+.practice .lists ul,
+.practice .lists ol {
+  padding: revert; /* Возвращаем стандартные отступы */
+}
+
+.practice .list {
+  margin: 1rem 0; /* Отступы */
+}
+
+/* Таблицы */
+.practice table {
+  table-layout: fixed; /* Фиксированная ширина колонок */
+  width: 100%; /* Ширина таблицы */
+  border-collapse: collapse; /* Объединение границ */
+  text-align: center; /* Выравнивание текста */
+}
+
+.practice table td {
+  text-align: left; /* Выравнивание текста в td */
+}
+
+.practice table td,
+.practice table th {
+  border: 1px solid #b6b5b5; /* Границы таблицы */
+  padding: 0.5rem; /* Внутренние отступы */
+}
+
+.practice table th {
+  background: #dddddd; /* Цвет фона заголовков */
+}
+
+/* Изображения */
+.practice .pic {
+  display: flex; /* Flex-контейнер */
+  justify-content: center; /* Выравнивание по центру */
+}
+
+.practice img {
+  max-width: 200px; /* Максимальная ширина */
+}
+
+/* Ссылки */
+.practice .links a {
+  color: var(--mainColor); /* Цвет ссылки */
+  text-decoration: none; /* Без подчеркивания */
+  padding: 0.5rem; /* Внутренний отступ */
+}
+
+.practice .links a::before {
+  content: ">"; /* Символ перед ссылкой */
+}
+
+.practice .links a::after {
+  content: "<"; /* Символ после ссылки */
+}
+
+/* Формы */
+.practice form {
+  display: flex; /* Flex-контейнер */
+  flex-direction: row; /* Элементы в строку */
+  flex-wrap: wrap; /* Перенос элементов */
+  align-items: center; /* Выравнивание */
+  gap: 0.5rem; /* Отступы */
+}
+
+/* Поля формы */
+.practice form input {
+  width: 49%; /* Ширина поля */
+  padding: 0.5rem; /* Внутренний отступ */
+  outline: none; /* Убираем outline */
+  border: 1px solid var(--mainColor); /* Граница */
+  border-radius: 5px; /* Скругление */
+  font-size: 14px; /* Размер шрифта */
+}
+
+/* Поле выбора цвета */
+.practice form input[type="color"] {
+  padding: 0; /* Убираем padding */
+  border: none; /* Убираем границу */
+}
+
+/* Radio button */
+.practice form input[type="radio"] {
+  width: auto; /* Автоматическая ширина */
+}
+
+/* Кнопка */
+.practice button {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--mainColor);
+  background: var(--mainColor);
+  border-radius: 50px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.practice button:hover {
+  background: #076483;
+  border: 1px solid #076483;
+}
+
+.practice button:active {
+  background: #0b8fbb;
+  border: 1px solid #0b8fbb;
+}
+
+/* Неактивная кнопка */
+.practice button:disabled {
+  background: #cccccc;
+  border: 1px solid #aaaaaa;
+  color: #666666;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.practice button:disabled:hover,
+.practice button:disabled:active {
+  background: #cccccc;
+  border: 1px solid #aaaaaa;
+  transform: none;
+}
+
+/* ABOUT */
+.about {
+  width: 100%; /* Ширина блока */
+  display: flex; /* Flex-контейнер */
+  flex-direction: column; /* Элементы в столбец */
+  margin-top: 4rem; /* Отступ сверху */
+}
+
+/* Заголовки */
+.title {
+  text-transform: uppercase; /* Заглавные буквы */
+  font-size: 60px; /* Размер шрифта */
+  font-weight: 900; /* Жирность */
+  color: #087ea4; /* Цвет текста */
+  margin: 1rem 0; /* Отступы */
+}
+
+.title.reverse {
+  text-align: end; /* Выравнивание справа */
+}
+
+/* Блок информации */
+.info {
+  display: flex; /* Flex-контейнер */
+  flex-direction: row; /* Элементы в строку */
+  align-items: center; /* Выравнивание */
+  justify-content: center; /* Центрирование */
+  gap: 4rem; /* Отступы */
+}
+
+.info img {
+  --pic: 250px; /* CSS-переменная */
+  width: var(--pic); /* Ширина */
+  height: var(--pic); /* Высота */
+  border-radius: calc(var(--pic) / 2); /* Скругление */
+  object-fit: cover; /* Кадрирование */
+}
+
+/* Текст about */
+.infoAboutMe {
+  display: flex; /* Flex-контейнер */
+  flex-direction: column; /* Столбец */
+  justify-content: flex-start; /* Выравнивание */
+  gap: 1rem; /* Отступы */
+}
+
+.infoAboutMe p {
+  text-indent: 1rem; /* Красная строка */
+}
+
+.myname h3 {
+  text-transform: uppercase; /* Заглавные буквы */
+  font-size: 28px; /* Размер текста */
+}
+
+.myname p {
+  color: gray; /* Серый цвет */
+  text-indent: 0; /* Без красной строки */
+}
+
+.skills,
+.portfolio,
+.contacts {
+  padding: 2rem 0;
+  /* Внутренние отступы сверху и снизу */
+
+  border-bottom: 1px solid #dddddd;
+  /* Линия-разделитель между блоками */
+
+  margin-top: 2rem;
+  /* Отступ сверху */
+
+  line-height: 1.8;
+  /* Межстрочный интервал */
+
+  color: #333333;
+  /* Цвет текста */
+}
+
+/* Skills */
+
+.skills {
+  background: #f8f8f8;
+  /* Светлый фон блока */
+
+  border-radius: 10px;
+  /* Скругление углов */
+
+  padding-left: 1.5rem;
+  /* Отступ слева */
+
+  padding-right: 1.5rem;
+  /* Отступ справа */
+}
+
+/* Portfolio */
+
+.portfolio {
+  background: #f3f9fb;
+  /* Голубоватый фон */
+
+  border-left: 5px solid var(--mainColor);
+  /* Цветная линия слева */
+
+  padding-left: 1.5rem;
+  /* Отступ слева */
+
+  border-radius: 10px;
+  /* Скругление углов */
+}
+
+/* Ссылки в Contacts */
+
+.contacts a {
+  color: var(--mainColor);
+  /* Цвет ссылок */
+
+  text-decoration: none;
+  /* Убираем подчеркивание */
+
+  font-weight: 700;
+  /* Жирный текст */
+
+  transition: all 0.3s ease;
+  /* Плавная анимация */
+}
+
+/* Эффект при наведении */
+
+.contacts a:hover {
+  text-decoration: underline;
+  /* Подчеркивание */
+
+  color: #076483;
+  /* Более темный цвет */
+}
+
+/* MEDIA */
+@media (max-width: 1280px) {
+  .wrapper {
+    width: 70vw; /* Увеличение ширины */
+  }
+
+  .practice {
+    display: flex; /* Flex-контейнер */
+    flex-direction: column; /* Столбец */
+  }
+
+  .practice form {
+    flex-direction: column; /* Поля формы в столбец */
+  }
+
+  .practice form input {
+    width: 100%; /* Полная ширина */
+    border: 1px solid #087ea4;
+  }
+}
+
+@media (max-width: 900px) {
+  .wrapper {
+    width: 85vw; /* Ширина */
+  }
+
+  nav {
+    display: none; /* Скрываем меню */
+  }
+
+  .title {
+    font-size: 40px; /* Размер заголовка */
+    text-align: center; /* Центрирование */
+  }
+
+  .title.reverse {
+    text-align: center; /* Центрирование */
+  }
+
+  .myname h3 {
+    text-transform: uppercase; /* Заглавные буквы */
+    font-size: 20px; /* Размер текста */
+  }
+
+  .info img {
+    --picHeight: 150px; /* Размер изображения */
+    width: var(--picHeight); /* Ширина */
+    height: var(--picHeight); /* Высота */
+  }
+}
+
+@media (max-width: 500px) {
+  .wrapper {
+    width: 90vw; /* Ширина */
+  }
+
+  .info {
+    flex-direction: column; /* Столбец */
+    flex-direction: column-reverse; /* Изображение снизу */
+    gap: 1.5rem; /* Отступы */
+  }
+
+  .infoAboutMe {
+    text-align: center; /* Выравнивание текста */
+  }
+}
+
+/* Принудительное центрирование лейбла "Показать пароль" */
+.practice form .show-password-label {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 0.5rem 0 !important;
+  gap: 0.5rem !important;
+  cursor: pointer;
+}
+
+/* Подсветка валидных и невалидных полей */
+.practice form input.valid {
+  border: 1px solid green !important;
+  background-color: #ffffff;
+}
+
+.practice form input.invalid {
+  border: 1px solid red !important;
+  background-color: #ffffff;
+}
+
+/* Для чекбоксов и радио кнопок подсветку не делаем, чтобы не мешать */
+.practice form input[type="checkbox"],
+.practice form input[type="radio"] {
+  border: none !important;
+  background: transparent !important;
+}
+
+/* Блок Camera */
+.camera {
+  background: #f8f8f8;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 2rem 0;
+}
+
+.camera h2 {
+  color: var(--mainColor);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.camera-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  justify-content: space-between;
+}
+
+.camera-controls label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  color: #333;
+  background: white;
+  padding: 0.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 100px;
+}
+
+.camera-controls input {
+  margin-top: 5px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.camera-preview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+#video {
+  border-radius: 10px;
+  border: 2px solid var(--mainColor);
+  transition: all 0.1s ease;
+  max-width: 100%;
+  height: auto;
+}
+
+.camera-btn {
+  background: var(--mainColor);
+  border: none;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1rem;
+  width: 100%;
+}
+
+.camera-btn:hover {
+  background: #076483;
+  transform: scale(1.02);
+}
+
+.photo-result {
+  text-align: center;
+}
+
+.photo-result h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+#photoImg {
+  max-width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 900px) {
+  .camera-controls {
+    flex-direction: column;
+  }
+  .camera-controls label {
+    width: 100%;
+  }
+}
